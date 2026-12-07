@@ -11,9 +11,9 @@ nodeGradle = "7.1.0"
 # renovate: datasource=node-version depName=node
 nodejs = "26.14.0"
 # renovate: datasource=npm depName=electron
-electronApp = "45.3.1"
+electronApp = "45.6.1"
 # renovate: datasource=npm depName=@electron/packager
-electronPackager = "20.3.0"
+electronPackager = "20.3.1"
 
 [libraries]
 ktor-server-core = { module = "io.ktor:ktor-server-core", version.ref = "ktor" }
